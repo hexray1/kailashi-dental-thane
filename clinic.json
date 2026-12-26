@@ -1,0 +1,215 @@
+{
+ "slug": "kailashi-dental-thane",
+ "name": "Kailashi Dental Care",
+ "short_name": "Kailashi Dental",
+ "brand_mark": "K",
+ "tagline": "Dental Clinic · Kasarvadavali, Thane West",
+ "city": "Thane",
+ "area": "Kasarvadavali, Thane West",
+ "state": "Maharashtra",
+ "pincode": "400615",
+ "address": "Office No. 209, Puranik Capitol, Ghodbunder Road, Opposite Big Center Mall, Kasarvadavali, Thane West, Thane, Maharashtra 400615",
+ "landmark": "Opposite Big Center Mall, Kasarvadavali, Ghodbunder Road, near Vitthal Temple.",
+ "phone_display": "088285 83587",
+ "phone_tel": "+918828583587",
+ "whatsapp": null,
+ "email": null,
+ "rating": 5.0,
+ "review_count": 424,
+ "five_star_count": null,
+ "maps_url": "https://www.google.com/maps/search/?api=1&query=Kailashi+Dental+Care+Thane",
+ "maps_embed": null,
+ "site_url": "https://kailashi-dental-thane.vercel.app",
+ "hours": [
+  {
+   "days": "Monday – Sunday",
+   "time": "9:00 AM – 9:00 PM"
+  }
+ ],
+ "hours_summary": "Open Daily 9 AM – 9 PM",
+ "open_hours": {
+  "0": [
+   [
+    9,
+    21
+   ]
+  ],
+  "1": [
+   [
+    9,
+    21
+   ]
+  ],
+  "2": [
+   [
+    9,
+    21
+   ]
+  ],
+  "3": [
+   [
+    9,
+    21
+   ]
+  ],
+  "4": [
+   [
+    9,
+    21
+   ]
+  ],
+  "5": [
+   [
+    9,
+    21
+   ]
+  ],
+  "6": [
+   [
+    9,
+    21
+   ]
+  ]
+ },
+ "doctor": {
+  "name": "Dr. Vishwajeet Kumar",
+  "role": "Dental Surgeon & Implantologist",
+  "qualifications": "BDS",
+  "bio": [
+   "Dr. Vishwajeet Kumar (BDS, Bharati Vidyapeeth, Navi Mumbai) has practised dentistry for 16 years and leads Kailashi Dental Care at Kasarvadavali, Thane West — a clinic serving the neighbourhood since 2010. Patients describe a soft-spoken, polite and knowledgeable doctor who guides every dental query patiently.",
+   "From painless root canal treatment to implants and dental surgery, his team is known for utmost care during every procedure — and for making even young patients smile through treatment."
+  ],
+  "focus": [
+   "Dental Implants",
+   "Root Canal Treatment",
+   "Dental Surgery",
+   "Kids Dentistry"
+  ]
+ },
+ "languages": [
+  "Hindi",
+  "Marathi",
+  "English"
+ ],
+ "services_listed": [
+  "dental-implants",
+  "root-canal",
+  "oral-surgery",
+  "cleaning-whitening",
+  "kids-dentistry"
+ ],
+ "facilities": [
+  "Open all 7 days",
+  "Dental surgery",
+  "Since 2010"
+ ],
+ "consult_fee": null,
+ "accent": {
+  "accent": "#5c7a1e",
+  "accent_d": "#476114",
+  "accent_soft": "#eef3e0",
+  "ink": "#1c2a08",
+  "ink_2": "#2c3f10",
+  "glow": "rgba(92,122,30,.22)"
+ },
+ "images": {
+  "hero": "real-01.jpg",
+  "about": "real-03.jpg",
+  "doctor": "real-02.jpg",
+  "gallery": [
+   "real-01.jpg",
+   "real-02.jpg",
+   "real-03.jpg",
+   "real-04.jpg",
+   "real-05.jpg",
+   "real-06.jpg"
+  ]
+ },
+ "copy": {
+  "hero_lines": [
+   "Thane's trusted dental care,",
+   "*open every single day*"
+  ],
+  "hero_sub": "Kailashi Dental Care at Kasarvadavali, Ghodbunder Road — Dr. Vishwajeet Kumar's 16 years of gentle expertise, rated 5.0 by 424 Google reviewers, open 9 AM to 9 PM daily since 2010.",
+  "why_intro": "Why Kasarvadavali families have trusted Kailashi Dental Care since 2010.",
+  "why_points": [
+   [
+    "Open 9 to 9, all 7 days",
+    "Tooth pain does not check the calendar. Kailashi Dental Care is open every day, 9:00 AM to 9:00 PM, on Ghodbunder Road."
+   ],
+   [
+    "16 years of experience",
+    "Dr. Vishwajeet Kumar (BDS) brings 16 years of practice as a dental surgeon and implantologist to every case."
+   ],
+   [
+    "Painless, careful procedures",
+    "Patients thank the team for utmost care during root canal treatment — a genuinely pain-free experience."
+   ],
+   [
+    "Soft-spoken guidance",
+    "A polite, knowledgeable doctor who explains and guides every dental query, with a decent, helpful staff."
+   ]
+  ],
+  "about_intro": "Serving Kasarvadavali smiles since 2010.",
+  "about_paras": [
+   "Kailashi Dental Care — कैलाशी दातांचा दवाखाना — has served Thane West since 2010 from Puranik Capitol on Ghodbunder Road, opposite Big Center Mall at Kasarvadavali. Its green, welcoming entrance is a familiar sight to the neighbourhood, and its 5.0 Google rating across 424 reviews is earned one gentle procedure at a time.",
+   "Dr. Vishwajeet Kumar, a BDS graduate of Bharati Vidyapeeth, Navi Mumbai, with 16 years of experience, practises as a dental surgeon and implantologist. The clinic describes itself as a dental clinic and dental surgery centre — from root canal treatment and implants to children's dentistry, where young patients leave with a thumbs-up.",
+   "Open every day from 9 AM to 9 PM, the clinic fits around Thane's busy schedules. Call 088285 83587 to book your visit."
+  ],
+  "doctor_intro": "Dr. Vishwajeet Kumar (BDS) — 16 years of soft-spoken, painless expertise at Kasarvadavali, Thane West.",
+  "journey_intro": "Your treatment journey at Kailashi Dental Care, from first call to confident smile.",
+  "reviews_intro": "Real words from Google reviewers of Kailashi Dental Care, Thane.",
+  "location_note": "Office 209, Puranik Capitol, Ghodbunder Road, opposite Big Center Mall, Kasarvadavali — near Vitthal Temple, Thane West.",
+  "footer_about": "Kailashi Dental Care, Kasarvadavali, Thane West — dental clinic and surgery since 2010, open daily 9 AM–9 PM. Rated 5.0 on Google by 424 reviewers.",
+  "cta_title": "Dental pain today? We are open today.",
+  "cta_sub": "Call 088285 83587 any day between 9 AM and 9 PM and get seen at Kasarvadavali, Ghodbunder Road.",
+  "seo_title": "Kailashi Dental Care, Kasarvadavali, Thane West | Open Daily 9 AM–9 PM",
+  "seo_desc": "Kailashi Dental Care, Puranik Capitol, Ghodbunder Road, Kasarvadavali, Thane West — Dr. Vishwajeet Kumar (BDS), 16 years experience, rated 5.0 by 424 Google reviewers. Implants, painless root canal and dental surgery, open daily. Call 088285 83587."
+ },
+ "reviews": [
+  {
+   "name": "Nikita Naidu",
+   "stars": 5,
+   "treatment": "Root Canal Treatment",
+   "text": "I had a great experience with root canal treatment in Kailashi Dental Care. They took utmost care while procedure. Thank you to Dr. Vishwajeet Kumar sir and team for painfree experience."
+  },
+  {
+   "name": "Google Reviewer",
+   "stars": 5,
+   "treatment": "General Dentistry",
+   "text": "Dr. Vishwajit is a very good soft spoken person and Dentist. The clinic is very good and his staff very decent and helpful."
+  },
+  {
+   "name": "Google Reviewer",
+   "stars": 5,
+   "treatment": "Consultation",
+   "text": "Kumar Sir is polite, knowledgeable and guides well for any of our dental query."
+  }
+ ],
+ "faqs": [
+  [
+   "Where is Kailashi Dental Care in Thane?",
+   "Office No. 209, Puranik Capitol, Ghodbunder Road, opposite Big Center Mall, Kasarvadavali, Thane West 400615 — near Vitthal Temple."
+  ],
+  [
+   "Is the clinic open on Sundays?",
+   "Yes. Google lists Kailashi Dental Care as open 9:00 AM to 9:00 PM every day, including Sundays. Call 088285 83587 to confirm your slot."
+  ],
+  [
+   "Who is the dentist?",
+   "Dr. Vishwajeet Kumar, BDS from Bharati Vidyapeeth, Navi Mumbai, with 16 years of experience as a dental surgeon and implantologist."
+  ],
+  [
+   "Since when is the clinic serving Thane?",
+   "The clinic's signboard says 'Since 2010' — over a decade and a half of dental care at Kasarvadavali."
+  ],
+  [
+   "Is root canal treatment painless here?",
+   "Patients specifically thank Dr. Vishwajeet Kumar and team for a pain-free root canal experience with utmost care during the procedure."
+  ],
+  [
+   "Is there another contact number?",
+   "The clinic signboard also lists 99679 91712. The primary number is 088285 83587."
+  ]
+ ]
+}
